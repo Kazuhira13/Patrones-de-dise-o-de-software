@@ -1,0 +1,14 @@
+{
+  "version": 2,
+  "dgSpecHash": "U+FTAxvJiGY=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\tgpp1\\OneDrive\\Desktop\\Patrones de diseño de software\\Patrones de diseño de software\\Patrones de diseño de software.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\tgpp1\\.nuget\\packages\\microsoft.net.sdk.compilers.toolset\\9.0.313\\microsoft.net.sdk.compilers.toolset.9.0.313.nupkg.sha512",
+    "C:\\Users\\tgpp1\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\8.0.26\\microsoft.windowsdesktop.app.ref.8.0.26.nupkg.sha512",
+    "C:\\Users\\tgpp1\\.nuget\\packages\\microsoft.netcore.app.ref\\8.0.26\\microsoft.netcore.app.ref.8.0.26.nupkg.sha512",
+    "C:\\Users\\tgpp1\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\8.0.26\\microsoft.aspnetcore.app.ref.8.0.26.nupkg.sha512",
+    "C:\\Users\\tgpp1\\.nuget\\packages\\microsoft.netcore.app.host.win-x64\\8.0.26\\microsoft.netcore.app.host.win-x64.8.0.26.nupkg.sha512"
+  ],
+  "logs": []
+}

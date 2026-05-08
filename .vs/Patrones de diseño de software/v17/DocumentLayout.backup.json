@@ -1,0 +1,182 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\tgpp1\\OneDrive\\Desktop\\Patrones de dise\u00F1o de software\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A71D9B07-C2F7-4FBF-BA93-A3A1806E90E0}|Patrones de dise\u00F1o de software\\Patrones de dise\u00F1o de software.csproj|c:\\users\\tgpp1\\onedrive\\desktop\\patrones de dise\u00F1o de software\\patrones de dise\u00F1o de software\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A71D9B07-C2F7-4FBF-BA93-A3A1806E90E0}|Patrones de dise\u00F1o de software\\Patrones de dise\u00F1o de software.csproj|solutionrelative:patrones de dise\u00F1o de software\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A71D9B07-C2F7-4FBF-BA93-A3A1806E90E0}|Patrones de dise\u00F1o de software\\Patrones de dise\u00F1o de software.csproj|c:\\users\\tgpp1\\onedrive\\desktop\\patrones de dise\u00F1o de software\\patrones de dise\u00F1o de software\\composite.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A71D9B07-C2F7-4FBF-BA93-A3A1806E90E0}|Patrones de dise\u00F1o de software\\Patrones de dise\u00F1o de software.csproj|solutionrelative:patrones de dise\u00F1o de software\\composite.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A71D9B07-C2F7-4FBF-BA93-A3A1806E90E0}|Patrones de dise\u00F1o de software\\Patrones de dise\u00F1o de software.csproj|c:\\users\\tgpp1\\onedrive\\desktop\\patrones de dise\u00F1o de software\\patrones de dise\u00F1o de software\\bridge.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A71D9B07-C2F7-4FBF-BA93-A3A1806E90E0}|Patrones de dise\u00F1o de software\\Patrones de dise\u00F1o de software.csproj|solutionrelative:patrones de dise\u00F1o de software\\bridge.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A71D9B07-C2F7-4FBF-BA93-A3A1806E90E0}|Patrones de dise\u00F1o de software\\Patrones de dise\u00F1o de software.csproj|c:\\users\\tgpp1\\onedrive\\desktop\\patrones de dise\u00F1o de software\\patrones de dise\u00F1o de software\\adapter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A71D9B07-C2F7-4FBF-BA93-A3A1806E90E0}|Patrones de dise\u00F1o de software\\Patrones de dise\u00F1o de software.csproj|solutionrelative:patrones de dise\u00F1o de software\\adapter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A71D9B07-C2F7-4FBF-BA93-A3A1806E90E0}|Patrones de dise\u00F1o de software\\Patrones de dise\u00F1o de software.csproj|c:\\users\\tgpp1\\onedrive\\desktop\\patrones de dise\u00F1o de software\\patrones de dise\u00F1o de software\\singleton.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A71D9B07-C2F7-4FBF-BA93-A3A1806E90E0}|Patrones de dise\u00F1o de software\\Patrones de dise\u00F1o de software.csproj|solutionrelative:patrones de dise\u00F1o de software\\singleton.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A71D9B07-C2F7-4FBF-BA93-A3A1806E90E0}|Patrones de dise\u00F1o de software\\Patrones de dise\u00F1o de software.csproj|c:\\users\\tgpp1\\onedrive\\desktop\\patrones de dise\u00F1o de software\\patrones de dise\u00F1o de software\\prototype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A71D9B07-C2F7-4FBF-BA93-A3A1806E90E0}|Patrones de dise\u00F1o de software\\Patrones de dise\u00F1o de software.csproj|solutionrelative:patrones de dise\u00F1o de software\\prototype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A71D9B07-C2F7-4FBF-BA93-A3A1806E90E0}|Patrones de dise\u00F1o de software\\Patrones de dise\u00F1o de software.csproj|c:\\users\\tgpp1\\onedrive\\desktop\\patrones de dise\u00F1o de software\\patrones de dise\u00F1o de software\\builder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A71D9B07-C2F7-4FBF-BA93-A3A1806E90E0}|Patrones de dise\u00F1o de software\\Patrones de dise\u00F1o de software.csproj|solutionrelative:patrones de dise\u00F1o de software\\builder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A71D9B07-C2F7-4FBF-BA93-A3A1806E90E0}|Patrones de dise\u00F1o de software\\Patrones de dise\u00F1o de software.csproj|c:\\users\\tgpp1\\onedrive\\desktop\\patrones de dise\u00F1o de software\\patrones de dise\u00F1o de software\\abstract builder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A71D9B07-C2F7-4FBF-BA93-A3A1806E90E0}|Patrones de dise\u00F1o de software\\Patrones de dise\u00F1o de software.csproj|solutionrelative:patrones de dise\u00F1o de software\\abstract builder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A71D9B07-C2F7-4FBF-BA93-A3A1806E90E0}|Patrones de dise\u00F1o de software\\Patrones de dise\u00F1o de software.csproj|c:\\users\\tgpp1\\onedrive\\desktop\\patrones de dise\u00F1o de software\\patrones de dise\u00F1o de software\\factory method.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A71D9B07-C2F7-4FBF-BA93-A3A1806E90E0}|Patrones de dise\u00F1o de software\\Patrones de dise\u00F1o de software.csproj|solutionrelative:patrones de dise\u00F1o de software\\factory method.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A71D9B07-C2F7-4FBF-BA93-A3A1806E90E0}|Patrones de dise\u00F1o de software\\Patrones de dise\u00F1o de software.csproj|c:\\users\\tgpp1\\onedrive\\desktop\\patrones de dise\u00F1o de software\\patrones de dise\u00F1o de software\\patrones de dise\u00F1o de software.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{A71D9B07-C2F7-4FBF-BA93-A3A1806E90E0}|Patrones de dise\u00F1o de software\\Patrones de dise\u00F1o de software.csproj|solutionrelative:patrones de dise\u00F1o de software\\patrones de dise\u00F1o de software.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 9,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Composite.cs",
+              "DocumentMoniker": "C:\\Users\\tgpp1\\OneDrive\\Desktop\\Patrones de dise\u00F1o de software\\Patrones de dise\u00F1o de software\\Composite.cs",
+              "RelativeDocumentMoniker": "Patrones de dise\u00F1o de software\\Composite.cs",
+              "ToolTip": "C:\\Users\\tgpp1\\OneDrive\\Desktop\\Patrones de dise\u00F1o de software\\Patrones de dise\u00F1o de software\\Composite.cs",
+              "RelativeToolTip": "Patrones de dise\u00F1o de software\\Composite.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAcwCsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-06T21:08:50.312Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Bridge.cs",
+              "DocumentMoniker": "C:\\Users\\tgpp1\\OneDrive\\Desktop\\Patrones de dise\u00F1o de software\\Patrones de dise\u00F1o de software\\Bridge.cs",
+              "RelativeDocumentMoniker": "Patrones de dise\u00F1o de software\\Bridge.cs",
+              "ToolTip": "C:\\Users\\tgpp1\\OneDrive\\Desktop\\Patrones de dise\u00F1o de software\\Patrones de dise\u00F1o de software\\Bridge.cs",
+              "RelativeToolTip": "Patrones de dise\u00F1o de software\\Bridge.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAA4wCkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-06T21:02:17.458Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Adapter.cs",
+              "DocumentMoniker": "C:\\Users\\tgpp1\\OneDrive\\Desktop\\Patrones de dise\u00F1o de software\\Patrones de dise\u00F1o de software\\Adapter.cs",
+              "RelativeDocumentMoniker": "Patrones de dise\u00F1o de software\\Adapter.cs",
+              "ToolTip": "C:\\Users\\tgpp1\\OneDrive\\Desktop\\Patrones de dise\u00F1o de software\\Patrones de dise\u00F1o de software\\Adapter.cs",
+              "RelativeToolTip": "Patrones de dise\u00F1o de software\\Adapter.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAIwCYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-06T21:01:24.556Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Singleton.cs",
+              "DocumentMoniker": "C:\\Users\\tgpp1\\OneDrive\\Desktop\\Patrones de dise\u00F1o de software\\Patrones de dise\u00F1o de software\\Singleton.cs",
+              "RelativeDocumentMoniker": "Patrones de dise\u00F1o de software\\Singleton.cs",
+              "ToolTip": "C:\\Users\\tgpp1\\OneDrive\\Desktop\\Patrones de dise\u00F1o de software\\Patrones de dise\u00F1o de software\\Singleton.cs",
+              "RelativeToolTip": "Patrones de dise\u00F1o de software\\Singleton.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-06T20:46:06.864Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Prototype.cs",
+              "DocumentMoniker": "C:\\Users\\tgpp1\\OneDrive\\Desktop\\Patrones de dise\u00F1o de software\\Patrones de dise\u00F1o de software\\Prototype.cs",
+              "RelativeDocumentMoniker": "Patrones de dise\u00F1o de software\\Prototype.cs",
+              "ToolTip": "C:\\Users\\tgpp1\\OneDrive\\Desktop\\Patrones de dise\u00F1o de software\\Patrones de dise\u00F1o de software\\Prototype.cs",
+              "RelativeToolTip": "Patrones de dise\u00F1o de software\\Prototype.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-06T20:45:37.507Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Builder.cs",
+              "DocumentMoniker": "C:\\Users\\tgpp1\\OneDrive\\Desktop\\Patrones de dise\u00F1o de software\\Patrones de dise\u00F1o de software\\Builder.cs",
+              "RelativeDocumentMoniker": "Patrones de dise\u00F1o de software\\Builder.cs",
+              "ToolTip": "C:\\Users\\tgpp1\\OneDrive\\Desktop\\Patrones de dise\u00F1o de software\\Patrones de dise\u00F1o de software\\Builder.cs",
+              "RelativeToolTip": "Patrones de dise\u00F1o de software\\Builder.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAuwDIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-06T20:44:53.338Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Patrones de dise\u00F1o de software.csproj",
+              "DocumentMoniker": "C:\\Users\\tgpp1\\OneDrive\\Desktop\\Patrones de dise\u00F1o de software\\Patrones de dise\u00F1o de software\\Patrones de dise\u00F1o de software.csproj",
+              "RelativeDocumentMoniker": "Patrones de dise\u00F1o de software\\Patrones de dise\u00F1o de software.csproj",
+              "ToolTip": "C:\\Users\\tgpp1\\OneDrive\\Desktop\\Patrones de dise\u00F1o de software\\Patrones de dise\u00F1o de software\\Patrones de dise\u00F1o de software.csproj",
+              "RelativeToolTip": "Patrones de dise\u00F1o de software\\Patrones de dise\u00F1o de software.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-05-06T20:39:06.929Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Abstract Builder.cs",
+              "DocumentMoniker": "C:\\Users\\tgpp1\\OneDrive\\Desktop\\Patrones de dise\u00F1o de software\\Patrones de dise\u00F1o de software\\Abstract Builder.cs",
+              "RelativeDocumentMoniker": "Patrones de dise\u00F1o de software\\Abstract Builder.cs",
+              "ToolTip": "C:\\Users\\tgpp1\\OneDrive\\Desktop\\Patrones de dise\u00F1o de software\\Patrones de dise\u00F1o de software\\Abstract Builder.cs",
+              "RelativeToolTip": "Patrones de dise\u00F1o de software\\Abstract Builder.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADcAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-06T20:40:37.445Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Factory Method.cs",
+              "DocumentMoniker": "C:\\Users\\tgpp1\\OneDrive\\Desktop\\Patrones de dise\u00F1o de software\\Patrones de dise\u00F1o de software\\Factory Method.cs",
+              "RelativeDocumentMoniker": "Patrones de dise\u00F1o de software\\Factory Method.cs",
+              "ToolTip": "C:\\Users\\tgpp1\\OneDrive\\Desktop\\Patrones de dise\u00F1o de software\\Patrones de dise\u00F1o de software\\Factory Method.cs",
+              "RelativeToolTip": "Patrones de dise\u00F1o de software\\Factory Method.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-06T20:39:56.014Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\tgpp1\\OneDrive\\Desktop\\Patrones de dise\u00F1o de software\\Patrones de dise\u00F1o de software\\Program.cs",
+              "RelativeDocumentMoniker": "Patrones de dise\u00F1o de software\\Program.cs",
+              "ToolTip": "C:\\Users\\tgpp1\\OneDrive\\Desktop\\Patrones de dise\u00F1o de software\\Patrones de dise\u00F1o de software\\Program.cs",
+              "RelativeToolTip": "Patrones de dise\u00F1o de software\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-06T20:35:00.097Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+C:\Users\tgpp1\OneDrive\Desktop\Patrones de diseño de software\Patrones de diseño de software\obj\Debug\net8.0\Patrones de diseño de software.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\tgpp1\OneDrive\Desktop\Patrones de diseño de software\Patrones de diseño de software\obj\Debug\net8.0\Patrones de diseño de software.AssemblyInfoInputs.cache
+C:\Users\tgpp1\OneDrive\Desktop\Patrones de diseño de software\Patrones de diseño de software\obj\Debug\net8.0\Patrones de diseño de software.AssemblyInfo.cs
+C:\Users\tgpp1\OneDrive\Desktop\Patrones de diseño de software\Patrones de diseño de software\obj\Debug\net8.0\Patrones de diseño de software.csproj.CoreCompileInputs.cache
