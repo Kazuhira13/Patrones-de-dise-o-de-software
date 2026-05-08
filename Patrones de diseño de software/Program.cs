@@ -8,7 +8,8 @@ using static Patrones_de_diseño_de_software.Factory_Method;
 using static Patrones_de_diseño_de_software.Prototype;
 
 
-//Aplicación al proyecto Clínica Dental 1. Factory Method
+//Aplicación al proyecto Clínica Dental 
+//1. Factory Method
 NotificadorFactory factory;
 
 if (tipo == "EMAIL")
@@ -37,23 +38,11 @@ Cita nuevaCita = new CitaBuilder()
     .ConMotivo("Evaluación general")
     .Build();
 
-//4. Prototype
-Tratamiento tratamientoBase = ObtenerTratamientoBase();
-
-Tratamiento tratamientoNuevo = tratamientoBase.Clonar();
-tratamientoNuevo.Precio = 350;
-tratamientoNuevo.Nombre = "Limpieza dental profunda";
-
-//5. Singleton
-builder.Services.AddSingleton<IJwtTokenService, JwtTokenService>();
 
 //6. Adapter
 INotificador notificador = new SmsAdapter(servicioSmsExterno);
 notificador.Enviar(telefonoPaciente, "Recordatorio de cita");
 
-//7. Bridge
-Notificacion notificacion = new RecordatorioCita(new CanalSms());
-notificacion.Enviar();
 
 //8. Composite
 GrupoMenu menuPrincipal = new GrupoMenu { Nombre = "Menú principal" };
